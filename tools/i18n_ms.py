@@ -1,8 +1,8 @@
 # English source string -> Bahasa Melayu (Malaysia). Keys must match tools/i18n_strings.py exactly.
 # Reviewed by Ari (ChatGPT) 2026-11-20; accepted fixes applied.
 MS = {
- 'HYUCKJIN Energy Plant Engineering (HJE) — waste-to-energy plants with patented low-NOx combustion. Since 1978.':
-   'HYUCKJIN Energy Plant Engineering (HJE): loji sisa kepada tenaga dengan teknologi pembakaran NOx rendah yang dipatenkan. Sejak 1978.',
+ 'HJE Engineering — waste-to-energy plants with patented low-NOx combustion. Since 1978.':
+   'HJE Engineering: loji sisa kepada tenaga dengan teknologi pembakaran NOx rendah yang dipatenkan. Sejak 1978.',
  'Waste-to-energy plants with patented low-NOx combustion. Since 1978.':
    'Loji sisa kepada tenaga dengan teknologi pembakaran NOx rendah yang dipatenkan. Sejak 1978.',
  'Company':
@@ -67,8 +67,8 @@ MS = {
    'Bangunan kilang HJE di Korea',
  'HJE factory · Republic of Korea':
    'Kilang HJE · Republik Korea',
- 'HYUCKJIN Energy Plant Engineering (HJE) has worked only in environmental engineering for more than 45 years. We burn waste completely, keep the flue gas clean, and send the heat to generate electricity for the communities and industries around the plant.':
-   'HYUCKJIN Energy Plant Engineering (HJE) telah menumpukan sepenuhnya kepada kejuruteraan alam sekitar selama lebih 45 tahun. Kami membakar sisa sepenuhnya, memastikan gas serombong kekal bersih, dan menggunakan habanya untuk menjana elektrik bagi komuniti serta industri di sekitar loji.',
+ 'HJE Engineering has worked only in environmental engineering for more than 45 years. We burn waste completely, keep the flue gas clean, and send the heat to generate electricity for the communities and industries around the plant.':
+   'HJE Engineering telah menumpukan sepenuhnya kepada kejuruteraan alam sekitar selama lebih 45 tahun. Kami membakar sisa sepenuhnya, memastikan gas serombong kekal bersih, dan menggunakan habanya untuk menjana elektrik bagi komuniti serta industri di sekitar loji.',
  'Our plants run in Korea and Malaysia, and governments in the Philippines, Indonesia, Vietnam, Cambodia and Costa Rica have asked us for proposals.':
    'Loji kami beroperasi di Korea dan Malaysia, dan kerajaan Filipina, Indonesia, Vietnam, Kemboja serta Costa Rica telah meminta cadangan daripada kami.',
  'About the company':
@@ -335,8 +335,8 @@ MS = {
    'Kilang Busan',
  'Kuala Lumpur branch':
    'Cawangan Kuala Lumpur',
- '© HYUCKJIN Energy Plant Engineering. All rights reserved.':
-   '© HYUCKJIN Energy Plant Engineering. Hak cipta terpelihara.',
+ '© HJE Engineering. All rights reserved.':
+   '© HJE Engineering. Hak cipta terpelihara.',
 }
 
 # Sustainability: how we keep it clean (proposal pp.29–32)

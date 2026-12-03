@@ -59,8 +59,8 @@ def build(code):
     s = s.replace('<html lang="en">', f'<html lang="{HTML_LANG[code]}">', 1)
     s = s.replace(f'content="{BASE}"', f'content="{BASE}{code}/"', 1)                 # og:url
     s = s.replace('content="en_US"', 'content="' + {'zh': 'zh_CN', 'es': 'es_419', 'ms': 'ms_MY'}[code] + '"', 1)
-    title = {'zh': 'HYUCKJIN Energy Plant Engineering | 垃圾发电', 'es': 'HYUCKJIN Energy Plant Engineering | Valorización energética',
-             'ms': 'HYUCKJIN Energy Plant Engineering | Sisa kepada tenaga'}[code]
+    title = {'zh': 'HJE Engineering | 垃圾发电', 'es': 'HJE Engineering | Valorización energética',
+             'ms': 'HJE Engineering | Sisa kepada tenaga'}[code]
     s = re.sub(r'<title>.*?</title>', f'<title>{title}</title>', s, count=1)
     s = re.sub(r'(<meta property="og:title" content=")[^"]*"', rf'\g<1>{title}"', s, count=1)
     # 3x re-burn stat: "3 stages" reads better in Chinese

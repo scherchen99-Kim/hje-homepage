@@ -2,9 +2,9 @@
 # Keys are text nodes / attribute values exactly as they appear in index.html (whitespace collapsed).
 T = {
  # ---- head / meta ----
- 'HYUCKJIN Energy Plant Engineering (HJE) — waste-to-energy plants with patented low-NOx combustion. Since 1978.':
-   ('HYUCKJIN Energy Plant Engineering（HJE）——以专利低氮燃烧技术建设垃圾发电厂。创立于1978年。',
-    'HYUCKJIN Energy Plant Engineering (HJE): plantas de valorización energética con combustión patentada de bajo NOx. Desde 1978.'),
+ 'HJE Engineering — waste-to-energy plants with patented low-NOx combustion. Since 1978.':
+   ('HJE Engineering——以专利低氮燃烧技术建设垃圾发电厂。创立于1978年。',
+    'HJE Engineering: plantas de valorización energética con combustión patentada de bajo NOx. Desde 1978.'),
  'Waste-to-energy plants with patented low-NOx combustion. Since 1978.':
    ('以专利低氮燃烧技术建设垃圾发电厂。创立于1978年。',
     'Plantas de valorización energética con combustión patentada de bajo NOx. Desde 1978.'),
@@ -55,9 +55,9 @@ T = {
     'No es un incinerador que termina en humo. Es una central eléctrica que empieza con los residuos.'),
  'HJE factory building in Korea': ('位于韩国的HJE工厂', 'Planta de HJE en Corea'),
  'HJE factory · Republic of Korea': ('HJE工厂 · 韩国', 'Planta de HJE · República de Corea'),
- 'HYUCKJIN Energy Plant Engineering (HJE) has worked only in environmental engineering for more than 45 years. We burn waste completely, keep the flue gas clean, and send the heat to generate electricity for the communities and industries around the plant.':
-   ('HYUCKJIN Energy Plant Engineering（HJE）四十五年多来专注于环境工程领域。我们将垃圾彻底燃烧，确保烟气洁净，并利用余热发电，供应给周边社区和产业。',
-    'HYUCKJIN Energy Plant Engineering (HJE) se ha dedicado exclusivamente a la ingeniería ambiental durante más de 45 años. Quemamos los residuos por completo, mantenemos limpios los gases de combustión y aprovechamos el calor para generar electricidad para las comunidades e industrias cercanas.'),
+ 'HJE Engineering has worked only in environmental engineering for more than 45 years. We burn waste completely, keep the flue gas clean, and send the heat to generate electricity for the communities and industries around the plant.':
+   ('HJE Engineering四十五年多来专注于环境工程领域。我们将垃圾彻底燃烧，确保烟气洁净，并利用余热发电，供应给周边社区和产业。',
+    'HJE Engineering se ha dedicado exclusivamente a la ingeniería ambiental durante más de 45 años. Quemamos los residuos por completo, mantenemos limpios los gases de combustión y aprovechamos el calor para generar electricidad para las comunidades e industrias cercanas.'),
  'Our plants run in Korea and Malaysia, and governments in the Philippines, Indonesia, Vietnam, Cambodia and Costa Rica have asked us for proposals.':
    ('我们的设施在韩国和马来西亚运行，菲律宾、印度尼西亚、越南、柬埔寨和哥斯达黎加政府也已邀请我们提交项目方案。',
     'Nuestras plantas operan en Corea y Malasia, y los gobiernos de Filipinas, Indonesia, Vietnam, Camboya y Costa Rica nos han solicitado propuestas.'),
@@ -212,10 +212,10 @@ T = {
  'Contact': ('联系方式', 'Contacto'),
  'Busan factory': ('釜山工厂', 'Planta de Busan'),
  'Kuala Lumpur branch': ('吉隆坡分公司', 'Sucursal de Kuala Lumpur'),
- '© HYUCKJIN Energy Plant Engineering. All rights reserved.': ('© HYUCKJIN Energy Plant Engineering 版权所有。', '© HYUCKJIN Energy Plant Engineering. Todos los derechos reservados.'),
+ '© HJE Engineering. All rights reserved.': ('© HJE Engineering 版权所有。', '© HJE Engineering. Todos los derechos reservados.'),
 }
 # strings that stay as they are in every language (names, codes, numbers)
-KEEP = {'HYUCKJIN Energy Plant Engineering', 'HYUCKJIN', 'Scroll', 'Sang Chul Choi', 'ISO 14001:2015', 'ISO 9001:2015',
+KEEP = {'HJE Engineering', 'Scroll', 'Sang Chul Choi', 'ISO 14001:2015', 'ISO 9001:2015',
         'IAF MLA · ISO 14001:2015 · ISO 9001:2015', 'POSCO ICT', 'hyuckjinb@hanmail.net', 'EN', 'English', '한국어'}
 
 # Sustainability: how we keep it clean (proposal pp.29–32)

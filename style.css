@@ -694,3 +694,7 @@ img{image-rendering:auto}
   .pcard img,.pcard--big img{aspect-ratio:16/9;height:auto;min-height:0}
   .news__img img{aspect-ratio:16/9;object-fit:cover}
 }
+
+/* narrow phones: the wide logo must not be squeezed */
+.logo img{flex-shrink:0}
+@media (max-width:360px){ .hdr .logo img{height:26px} }
