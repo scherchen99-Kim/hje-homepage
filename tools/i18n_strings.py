@@ -44,11 +44,11 @@ T = {
  'Langkawi visit': ('兰卡威参观', 'Visita a Langkawi'),
  'Pause': ('暂停', 'Pausa'),
  # ---- CEO ----
- 'CEO message': ('总裁致辞', 'Mensaje del director general'),
+ 'Message': ('致辞', 'Mensaje'),
  '“We put the customer\'s need for a clean environment first, and we keep improving our technology to meet it. Our goal is to be a company that partners around the world can trust.”':
    ('“我们始终把客户对清洁环境的需求放在首位，并不断改进技术来满足这一需求。我们的目标是成为全球合作伙伴都信赖的企业。”',
     '“Ponemos en primer lugar la necesidad de nuestros clientes de un ambiente limpio y seguimos mejorando nuestra tecnología para cumplirla. Nuestra meta es ser una empresa en la que confíen socios de todo el mundo.”'),
- 'CEO · Top Engineer': ('总裁 · 首席工程师', 'Director general · Ingeniero jefe'),
+ 'Top Engineer': ('首席工程师', 'Ingeniero jefe'),
  # ---- intro ----
  'Not an incinerator that ends with smoke. A power plant that starts with waste.':
    ('不是以浓烟告终的<span class="nw">焚烧厂，</span><br>而是从垃圾开始的<span class="nw">发电厂。</span>',

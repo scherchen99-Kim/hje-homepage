@@ -55,12 +55,12 @@ MS = {
    'Lawatan ke Langkawi',
  'Pause':
    'Jeda',
- 'CEO message':
-   'Perutusan Ketua Pegawai Eksekutif',
+ 'Message':
+   'Perutusan',
  "“We put the customer's need for a clean environment first, and we keep improving our technology to meet it. Our goal is to be a company that partners around the world can trust.”":
    '“Kami mengutamakan keperluan pelanggan terhadap alam sekitar yang bersih dan terus menambah baik teknologi kami untuk memenuhinya. Matlamat kami adalah untuk menjadi syarikat yang dipercayai oleh rakan kongsi di seluruh dunia.”',
- 'CEO · Top Engineer':
-   'Ketua Pegawai Eksekutif · Ketua Jurutera',
+ 'Top Engineer':
+   'Ketua Jurutera',
  'Not an incinerator that ends with smoke. A power plant that starts with waste.':
    'Bukan insinerator yang berakhir dengan asap, tetapi loji janakuasa yang bermula daripada sisa.',
  'HJE factory building in Korea':
