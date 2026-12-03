@@ -6,7 +6,7 @@ from i18n_strings import T, KEEP
 from i18n_ms import MS
 TABLES = {'zh': {k: v[0] for k, v in T.items()}, 'es': {k: v[1] for k, v in T.items()}, 'ms': MS}
 
-BASE = 'https://scherchen99-kim.github.io/hje-homepage/'
+BASE = 'https://www.biorefuse.com/'
 LANGS = [('en', '', 'English', 'EN'), ('ko', 'ko/', '한국어', 'KO'), ('zh', 'zh/', '简体中文', '中文'), ('es', 'es/', 'Español', 'ES'), ('ms', 'ms/', 'Bahasa Melayu', 'MS')]
 HTML_LANG = {'en': 'en', 'ko': 'ko', 'zh': 'zh-CN', 'es': 'es', 'ms': 'ms'}
 
