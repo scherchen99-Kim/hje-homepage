@@ -50,15 +50,15 @@ T = {
     '“Ponemos en primer lugar la necesidad de nuestros clientes de un ambiente limpio y seguimos mejorando nuestra tecnología para cumplirla. Nuestra meta es ser una empresa en la que confíen socios de todo el mundo.”'),
  'CEO': ('总裁', 'CEO'),
  'MSW–PHG (pyrolysis hydrogen gasification)': ('MSW–PHG（热解制氢气化）', 'MSW–PHG (gasificación de hidrógeno por pirólisis)'),
- 'Fully automated, AI-based PHG system developed': ('成功开发全自动AI PHG系统', 'Desarrollo de un sistema PHG totalmente automatizado y basado en IA'),
- 'Higher operating efficiency, lower operating costs and clean, pollution-free MSW treatment': ('提高运行效率，降低运营成本，实现无公害的环保MSW处理', 'Mayor eficiencia operativa, menores costos de operación y tratamiento de RSU limpio y sin contaminación'),
- 'Generates 17 MW to a maximum of 24 MW, depending on the calorific value of the waste': ('根据垃圾热值，发电功率可达17 MW至最高24 MW', 'Genera desde 17 MW hasta un máximo de 24 MW, según el poder calorífico de los residuos'),
+ 'Fully automated, AI-based PHG system developed': ('成功开发基于人工智能的全自动PHG系统', 'Desarrollo de un sistema PHG totalmente automatizado y basado en IA'),
+ 'Maximized operating efficiency, reduced operating costs and environmentally friendly MSW treatment without pollution': ('最大限度提高运行效率，降低运营成本，实现无污染的环保MSW处理', 'Máxima eficiencia operativa, reducción de los costos de operación y tratamiento ecológico de RSU sin contaminación'),
+ 'Generates 17 MW to a maximum of 24 MW, depending on the calorific value of the waste': ('根据垃圾热值，可实现17 MW至最高24 MW的发电功率', 'Genera desde 17 MW hasta un máximo de 24 MW, según el poder calorífico de los residuos'),
  # ---- intro ----
  'Not an incinerator that ends with smoke. A power plant that starts with waste.':
    ('不是以浓烟告终的<span class="nw">焚烧厂，</span><br>而是从垃圾开始的<span class="nw">发电厂。</span>',
     'No es un incinerador que termina en humo. Es una central eléctrica que empieza con los residuos.'),
  'HJE building in Korea': ('位于韩国的HJE建筑', 'Edificio de HJE en Corea'),
- 'HJE · Republic of Korea': ('HJE · 韩国', 'HJE · República de Corea'),
+ 'HJE facility · Republic of Korea': ('HJE全景 · 韩国', 'Vista general de HJE · República de Corea'),
  'HJE Engineering has worked only in environmental engineering for more than 45 years. We burn waste completely, keep the flue gas clean, and send the heat to generate electricity for the communities and industries around the plant.':
    ('HJE Engineering四十五年多来专注于环境工程领域。我们将垃圾彻底燃烧，确保烟气洁净，并利用余热发电，供应给周边社区和产业。',
     'HJE Engineering se ha dedicado exclusivamente a la ingeniería ambiental durante más de 45 años. Quemamos los residuos por completo, mantenemos limpios los gases de combustión y aprovechamos el calor para generar electricidad para las comunidades e industrias cercanas.'),

@@ -63,14 +63,14 @@ MS = {
    'Ketua Pegawai Eksekutif',
  'MSW–PHG (pyrolysis hydrogen gasification)': 'MSW–PHG (penggasan hidrogen melalui pirolisis)',
  'Fully automated, AI-based PHG system developed': 'Sistem PHG automatik sepenuhnya berasaskan AI berjaya dibangunkan',
- 'Higher operating efficiency, lower operating costs and clean, pollution-free MSW treatment': 'Kecekapan operasi lebih tinggi, kos operasi lebih rendah dan rawatan MSW yang bersih tanpa pencemaran',
- 'Generates 17 MW to a maximum of 24 MW, depending on the calorific value of the waste': 'Menjana 17 MW hingga maksimum 24 MW, bergantung pada nilai kalori sisa',
+ 'Maximized operating efficiency, reduced operating costs and environmentally friendly MSW treatment without pollution': 'Memaksimumkan kecekapan operasi, mengurangkan kos operasi dan melaksanakan rawatan MSW mesra alam tanpa pencemaran',
+ 'Generates 17 MW to a maximum of 24 MW, depending on the calorific value of the waste': 'Menjana kuasa antara 17 MW hingga maksimum 24 MW, bergantung pada nilai haba sisa',
  'Not an incinerator that ends with smoke. A power plant that starts with waste.':
    'Bukan insinerator yang berakhir dengan asap, tetapi loji janakuasa yang bermula daripada sisa.',
  'HJE building in Korea':
    'Bangunan HJE di Korea',
- 'HJE · Republic of Korea':
-   'HJE · Republik Korea',
+ 'HJE facility · Republic of Korea':
+   'Pemandangan keseluruhan HJE · Republik Korea',
  'HJE Engineering has worked only in environmental engineering for more than 45 years. We burn waste completely, keep the flue gas clean, and send the heat to generate electricity for the communities and industries around the plant.':
    'HJE Engineering telah menumpukan sepenuhnya kepada kejuruteraan alam sekitar selama lebih 45 tahun. Kami membakar sisa sepenuhnya, memastikan gas serombong kekal bersih, dan menggunakan habanya untuk menjana elektrik bagi komuniti serta industri di sekitar loji.',
  'Our plants run in Korea and Malaysia, and governments in the Philippines, Indonesia, Vietnam, Cambodia and Costa Rica have asked us for proposals.':
@@ -82,7 +82,7 @@ MS = {
  'Founded as Korea agent for Lamborghini and Thermomec burners (Italy)':
    'Ditubuhkan sebagai ejen Korea bagi penunu Lamborghini dan Thermomec (Itali)',
  'Developed gun-type heavy oil burner':
-   'Membangunkan penunu minyak bahan api berat jenis gun-type',
+   'Membangunkan penunu minyak bahan api berat jenis pistol',
  'Selected by the Ministry of Knowledge Economy for food-waste-to-fuel technology':
    'Dipilih oleh Kementerian Ekonomi Pengetahuan Korea untuk teknologi penukaran sisa makanan kepada bahan api',
  'Supplied dryer and deodorization system to Incheon landfill RDF facility':
@@ -318,7 +318,7 @@ MS = {
  '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, Republic of Korea':
    '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, Republik Korea',
  '1st factory':
-   'Kilang pertama',
+   'Kilang 1',
  '1178-3 Jisa-dong, Gangseo-gu, Busan Metropolitan City, Republic of Korea':
    '1178-3 Jisa-dong, Gangseo-gu, Bandar Raya Metropolitan Busan, Republik Korea',
  'HJE-AFRICA, Tunis, Tunisia':
@@ -354,7 +354,7 @@ MS.update({
  'Total plant and recycling engineering': 'Kejuruteraan menyeluruh bagi loji dan kitar semula',
  'HJE Engineering was established in 1978 and specializes in environmental business with advanced eco-technology. We are a pioneer in Korea in building plants that turn biomass (palm), municipal, industrial and hospital waste into energy.': 'HJE Engineering ditubuhkan pada tahun 1978 dan mengkhusus dalam bidang alam sekitar dengan teknologi hijau termaju. Kami ialah perintis di Korea dalam pembinaan loji yang menukar biojisim (sawit) serta sisa perbandaran, perindustrian dan hospital kepada tenaga.',
  'Established as the Korea agent of Lamborghini and Thermomec, Italy': 'Ditubuhkan sebagai ejen Korea bagi Lamborghini dan Thermomec, Itali',
- 'Developed a gun-type heavy oil burner, the first in the Korean market': 'Membangunkan penunu minyak bahan api berat jenis gun-type, yang pertama di pasaran Korea',
+ 'Developed a gun-type heavy oil burner, the first in the Korean market': 'Membangunkan penunu minyak bahan api berat jenis pistol, yang pertama di pasaran Korea',
  'Worked with Samsung Engineering, LG Machine and Hyundai Heavy Industries on incinerators optimized for Korea': 'Bekerjasama dengan Samsung Engineering, LG Machine dan Hyundai Heavy Industries bagi insinerator yang dioptimumkan untuk Korea',
  'Appointed consulting company for biomass gas burners': 'Dilantik sebagai syarikat perunding bagi penunu gas biojisim',
  'Incinerator patent for food waste treatment technology and zeolite. PHG system developed': 'Paten insinerator bagi teknologi rawatan sisa makanan dan zeolit. Sistem PHG dibangunkan',
