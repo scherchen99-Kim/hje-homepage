@@ -2,8 +2,8 @@
 # Keys are text nodes / attribute values exactly as they appear in index.html (whitespace collapsed).
 T = {
  # ---- head / meta ----
- 'HJE Engineering designs and builds PHG (pyrolysis hydrogen gasification) power systems, waste-to-energy plants, incinerators for municipal, industrial and medical waste, and sludge drying systems, with patented low-NOx combustion. Since 1978.':
-   ('HJE Engineering设计和建设PHG（热解制氢气化）发电系统、垃圾发电厂、生活、工业和医疗垃圾焚烧炉及污泥干燥系统，采用专利低氮燃烧技术。创立于1978年。', 'HJE Engineering diseña y construye sistemas PHG (gasificación de hidrógeno por pirólisis), plantas de valorización energética, incineradores de residuos municipales, industriales y hospitalarios y sistemas de secado de lodos, con combustión patentada de bajo NOx. Desde 1978.'),
+ 'HJE Engineering designs and builds PHG (Pyrolysis Hydrogen Gasification) power systems, waste-to-energy plants, incinerators for municipal, industrial and medical waste, and sludge drying systems, with patented low-NOx combustion. Since 1978.':
+   ('HJE Engineering设计和建设PHG（Pyrolysis Hydrogen Gasification，热解制氢气化）发电系统、垃圾发电厂、生活、工业和医疗垃圾焚烧炉及污泥干燥系统，采用专利低氮燃烧技术。创立于1978年。', 'HJE Engineering diseña y construye sistemas PHG (Pyrolysis Hydrogen Gasification, gasificación de hidrógeno por pirólisis), plantas de valorización energética, incineradores de residuos municipales, industriales y hospitalarios y sistemas de secado de lodos, con combustión patentada de bajo NOx. Desde 1978.'),
  'Waste-to-energy plants with patented low-NOx combustion. Since 1978.':
    ('以专利低氮燃烧技术建设垃圾发电厂。创立于1978年。',
     'Plantas de valorización energética con combustión patentada de bajo NOx. Desde 1978.'),

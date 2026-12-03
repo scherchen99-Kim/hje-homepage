@@ -1,8 +1,8 @@
 # English source string -> Bahasa Melayu (Malaysia). Keys must match tools/i18n_strings.py exactly.
 # Reviewed by Ari (ChatGPT) 2026-11-20; accepted fixes applied.
 MS = {
- 'HJE Engineering designs and builds PHG (pyrolysis hydrogen gasification) power systems, waste-to-energy plants, incinerators for municipal, industrial and medical waste, and sludge drying systems, with patented low-NOx combustion. Since 1978.':
-   'HJE Engineering mereka bentuk dan membina sistem janakuasa PHG (penggasan hidrogen melalui pirolisis), loji sisa kepada tenaga, insinerator sisa perbandaran, industri dan hospital serta sistem pengeringan enap cemar dengan teknologi pembakaran NOx rendah yang dipatenkan. Sejak 1978.',
+ 'HJE Engineering designs and builds PHG (Pyrolysis Hydrogen Gasification) power systems, waste-to-energy plants, incinerators for municipal, industrial and medical waste, and sludge drying systems, with patented low-NOx combustion. Since 1978.':
+   'HJE Engineering mereka bentuk dan membina sistem janakuasa PHG (Pyrolysis Hydrogen Gasification, penggasan hidrogen melalui pirolisis), loji sisa kepada tenaga, insinerator sisa perbandaran, industri dan hospital serta sistem pengeringan enap cemar dengan teknologi pembakaran NOx rendah yang dipatenkan. Sejak 1978.',
  'Waste-to-energy plants with patented low-NOx combustion. Since 1978.':
    'Loji sisa kepada tenaga dengan teknologi pembakaran NOx rendah yang dipatenkan. Sejak 1978.',
  'Company':
