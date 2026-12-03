@@ -44,17 +44,21 @@ T = {
  'Langkawi visit': ('兰卡威参观', 'Visita a Langkawi'),
  'Pause': ('暂停', 'Pausa'),
  # ---- CEO ----
- 'Message': ('致辞', 'Mensaje'),
+ 'CEO message': ('总裁致辞', 'Mensaje de la Dirección General'),
  '“We put the customer\'s need for a clean environment first, and we keep improving our technology to meet it. Our goal is to be a company that partners around the world can trust.”':
    ('“我们始终把客户对清洁环境的需求放在首位，并不断改进技术来满足这一需求。我们的目标是成为全球合作伙伴都信赖的企业。”',
     '“Ponemos en primer lugar la necesidad de nuestros clientes de un ambiente limpio y seguimos mejorando nuestra tecnología para cumplirla. Nuestra meta es ser una empresa en la que confíen socios de todo el mundo.”'),
- 'Top Engineer': ('首席工程师', 'Ingeniero jefe'),
+ 'CEO': ('总裁', 'CEO'),
+ 'MSW–PHG (pyrolysis hydrogen gasification)': ('MSW–PHG（热解制氢气化）', 'MSW–PHG (gasificación de hidrógeno por pirólisis)'),
+ 'Fully automated, AI-based PHG system developed': ('成功开发全自动AI PHG系统', 'Desarrollo de un sistema PHG totalmente automatizado y basado en IA'),
+ 'Higher operating efficiency, lower operating costs and clean, pollution-free MSW treatment': ('提高运行效率，降低运营成本，实现无公害的环保MSW处理', 'Mayor eficiencia operativa, menores costos de operación y tratamiento de RSU limpio y sin contaminación'),
+ 'Generates 17 MW to a maximum of 24 MW, depending on the calorific value of the waste': ('根据垃圾热值，发电功率可达17 MW至最高24 MW', 'Genera desde 17 MW hasta un máximo de 24 MW, según el poder calorífico de los residuos'),
  # ---- intro ----
  'Not an incinerator that ends with smoke. A power plant that starts with waste.':
    ('不是以浓烟告终的<span class="nw">焚烧厂，</span><br>而是从垃圾开始的<span class="nw">发电厂。</span>',
     'No es un incinerador que termina en humo. Es una central eléctrica que empieza con los residuos.'),
- 'HJE factory building in Korea': ('位于韩国的HJE工厂', 'Planta de HJE en Corea'),
- 'HJE factory · Republic of Korea': ('HJE工厂 · 韩国', 'Planta de HJE · República de Corea'),
+ 'HJE building in Korea': ('位于韩国的HJE建筑', 'Edificio de HJE en Corea'),
+ 'HJE · Republic of Korea': ('HJE · 韩国', 'HJE · República de Corea'),
  'HJE Engineering has worked only in environmental engineering for more than 45 years. We burn waste completely, keep the flue gas clean, and send the heat to generate electricity for the communities and industries around the plant.':
    ('HJE Engineering四十五年多来专注于环境工程领域。我们将垃圾彻底燃烧，确保烟气洁净，并利用余热发电，供应给周边社区和产业。',
     'HJE Engineering se ha dedicado exclusivamente a la ingeniería ambiental durante más de 45 años. Quemamos los residuos por completo, mantenemos limpios los gases de combustión y aprovechamos el calor para generar electricidad para las comunidades e industrias cercanas.'),
@@ -200,7 +204,7 @@ T = {
  'Talk to our engineering team.': ('欢迎联系我们的工程团队。', 'Hable con nuestro equipo de ingeniería.'),
  'Head office': ('总部', 'Oficina central'),
  '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, Republic of Korea': ('韩国京畿道抱川市苏屹邑古毛里534', '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, República de Corea'),
- '1st office': ('第一办公室', 'Primera oficina'),
+ '1st factory': ('第一工厂', 'Primera fábrica'),
  '1178-3 Jisa-dong, Gangseo-gu, Busan Metropolitan City, Republic of Korea': ('韩国釜山广域市江西区智士洞1178-3', '1178-3 Jisa-dong, Gangseo-gu, Ciudad Metropolitana de Busan, República de Corea'),
  'HJE-AFRICA, Tunis, Tunisia': ('HJE-AFRICA，突尼斯共和国突尼斯市', 'HJE-AFRICA, Túnez (Túnez)'),
  'Branch': ('分公司', 'Sucursal'),
@@ -216,8 +220,32 @@ T = {
  '© HJE Engineering. All rights reserved.': ('© HJE Engineering 版权所有。', '© HJE Engineering. Todos los derechos reservados.'),
 }
 # strings that stay as they are in every language (names, codes, numbers)
-KEEP = {'HJE Engineering', 'Scroll', 'Sang Chul Choi', 'ISO 14001:2015', 'ISO 9001:2015',
+KEEP = {'HJE Engineering', 'Scroll', 'YoonJoo Choi', 'ISO 14001:2015', 'ISO 9001:2015',
         'IAF MLA · ISO 14001:2015 · ISO 9001:2015', 'POSCO ICT', 'hyuckjinb@hanmail.net', 'EN', 'English', '한국어'}
 
 # Sustainability: how we keep it clean (proposal pp.29–32)
 T.update({'How we keep it clean': ('如何保持清洁燃烧', 'Cómo mantenemos una combustión limpia'), 'Clean at the source, not cleaned up afterwards': ('从源头减少污染，而不是事后处理', 'Prevenimos la contaminación desde el origen, en lugar de tratarla después'), 'Most incinerators burn first and then scrub the smoke with large amounts of chemicals. HJE plants are built so that less pollution forms in the first place, and what remains is measured continuously at the stack.': ('多数焚烧炉先燃烧，再使用大量药剂处理烟气。HJE电厂通过优化设计，从源头减少污染物的生成，并在烟囱处持续监测最终排放。', 'La mayoría de los incineradores primero queman los residuos y después tratan los gases de combustión con grandes cantidades de reactivos químicos. Las plantas de HJE están diseñadas para reducir la formación de contaminantes desde el origen, y las emisiones restantes se monitorean continuamente en la chimenea.'), 'Black smoke from another incinerator stack': ('其他焚烧炉烟囱排出的黑烟', 'Humo negro de la chimenea de otro incinerador'), 'Other incinerators': ('其他焚烧炉', 'Otros incineradores'), 'HJE incinerator stack in operation': ('运行中的HJE焚烧炉烟囱', 'Chimenea de un incinerador de HJE en operación'), 'HJE incinerator in operation': ('运行中的HJE焚烧炉', 'Incinerador de HJE en operación'), 'Three-stage low-NOx combustion': ('三级低NOx燃烧', 'Combustión de bajo NOx en tres etapas'), 'Our patented burner re-burns the gas in three stages. By controlling fuel/air mixing, oxygen and flame temperature, it reduces the formation of nitrogen oxides (NOx).': ('我们的专利燃烧器采用三级再燃技术。通过控制燃料与空气的混合比例、氧气浓度及火焰温度，减少氮氧化物（NOx）的生成。', 'Nuestro quemador patentado utiliza un proceso de recombustión en tres etapas. Mediante el control de la mezcla de combustible y aire, la concentración de oxígeno y la temperatura de la llama, reduce la formación de óxidos de nitrógeno (NOx).'), 'Less than 1/30 of the chemicals': ('药剂用量不到1/30', 'Menos de 1/30 de los productos químicos'), 'Because the gas leaving the furnace is already clean, flue gas treatment needs under 1/30 of the chemicals other plants use, and its running cost becomes negligible.': ('由于离开炉膛的烟气已经比较洁净，烟气处理所需药剂不到其他电厂的1/30，运行成本几乎可以忽略。', 'Como los gases que salen del horno ya contienen menos contaminantes, el tratamiento de gases de combustión requiere menos de 1/30 de los reactivos químicos que usan otras plantas, lo que reduce considerablemente los costos operativos.'), 'Odor turned into a cleaning agent': ('把臭气变成净化剂', 'Del mal olor a un agente reductor de contaminantes'), 'Ammonia-laden air from the waste pit and dryer is fed in as combustion air, and the odor compounds are broken down above 250 °C. The ammonia also helps reduce NOx, on the same principle as urea in diesel exhaust treatment.': ('垃圾储坑和干燥机中含有氨气的空气被引入炉内作为助燃空气，其中的恶臭成分在250 °C以上分解。氨还可参与氮氧化物（NOx）的还原，原理与柴油车使用尿素溶液处理尾气相同。', 'El aire con amoníaco procedente de la fosa de residuos y del secador se introduce como aire de combustión, y los compuestos responsables del mal olor se descomponen a más de 250 °C. El amoníaco también ayuda a reducir los óxidos de nitrógeno (NOx), con el mismo principio que la urea en el tratamiento de gases de escape de los motores diésel.'), 'About 1/30 of the wastewater, measured': ('废水产生量约为其他焚烧炉的1/30', 'Cerca de 1/30 de las aguas residuales, medido'), 'Cleaner combustion leaves about 1/30 of the wastewater of other incinerators. Stack emissions are recorded continuously by a CEMS (called TMS in Korea), the monitoring standard used worldwide.': ('更洁净的燃烧使废水产生量降至其他焚烧炉的约1/30。烟囱排放通过连续排放监测系统（CEMS，韩国称TMS）实时记录，这是国际通用的监测标准。', 'Una combustión más limpia genera cerca de 1/30 del volumen de aguas residuales de otros incineradores. Las emisiones de la chimenea se registran continuamente mediante un sistema de monitoreo continuo de emisiones (CEMS, denominado TMS en Corea), el estándar utilizado en todo el mundo.')})
+
+# ---- what we do ----
+T.update({
+ 'What we do': ('业务领域', 'Qué hacemos'),
+ 'Total plant and recycling engineering': ('综合工程设施与资源回收工程', 'Ingeniería integral de plantas y reciclaje'),
+ 'HJE Engineering was established in 1978 and specializes in environmental business with advanced eco-technology. We are a pioneer in Korea in building plants that turn biomass (palm), municipal, industrial and hospital waste into energy.': ('HJE Engineering创立于1978年，凭借先进的环保技术，专注于环保工程业务。我们在韩国率先开发将生物质（棕榈）、生活垃圾、工业废弃物和医疗废弃物转化为能源的设施。', 'HJE Engineering se fundó en 1978 y se especializa en el sector ambiental con tecnología ecológica avanzada. Somos pioneros en Corea en la construcción de plantas que convierten biomasa (palma) y residuos municipales, industriales y hospitalarios en energía.'),
+ 'Established as the Korea agent of Lamborghini and Thermomec, Italy': ('作为意大利Lamborghini和Thermomec的韩国代理商成立', 'Fundada como representante en Corea de Lamborghini y Thermomec, de Italia'),
+ 'Developed a gun-type heavy oil burner, the first in the Korean market': ('在韩国市场率先研发枪式重油燃烧器', 'Desarrollo del primer quemador tipo pistola para combustóleo pesado en el mercado coreano'),
+ 'Worked with Samsung Engineering, LG Machine and Hyundai Heavy Industries on incinerators optimized for Korea': ('与三星工程、LG机械和现代重工合作开发适合韩国的焚烧炉', 'Colaboración con Samsung Engineering, LG Machine y Hyundai Heavy Industries en incineradores optimizados para Corea'),
+ 'Appointed consulting company for biomass gas burners': ('被选为生物质燃气燃烧器咨询公司', 'Seleccionada como empresa consultora en quemadores de gas de biomasa'),
+ 'Incinerator patent for food waste treatment technology and zeolite. PHG system developed': ('获得厨余垃圾处理技术及沸石焚烧炉专利，研发PHG系统', 'Patente de incinerador para tratamiento de residuos de alimentos y zeolita. Desarrollo del sistema PHG'),
+ 'Langkawi incinerator plant, Malaysia: built and managed with our technology for domestic and landfill waste': ('马来西亚兰卡威焚烧厂：采用我们的技术建设和运营，处理生活垃圾及填埋场垃圾', 'Planta incineradora de Langkawi (Malasia): construida y operada con nuestra tecnología para tratar residuos domésticos y residuos de rellenos sanitarios'),
+ 'Main technologies': ('主要技术', 'Tecnologías principales'),
+ 'Incinerators and furnaces for municipal and industrial waste': ('生活及工业废弃物焚烧炉与炉窑系统', 'Incineradores y hornos para residuos municipales e industriales'),
+ 'Wastewater treatment for food waste and sewage': ('厨余废水及生活污水处理', 'Tratamiento de aguas residuales procedentes de residuos de alimentos y de alcantarillado'),
+ 'Sewage sludge treatment': ('污水污泥处理', 'Tratamiento de lodos de aguas residuales'),
+ 'White smoke removal': ('白烟消除系统', 'Sistemas de eliminación de la pluma blanca'),
+ 'Drying of sludge from steelmaking (carbon), paper, sewage and livestock manure': ('钢铁行业碳泥、造纸污泥、污水处理污泥及畜禽粪便干燥', 'Secado de lodos de la industria siderúrgica (carbono), papelera y del tratamiento de aguas residuales, así como de estiércol ganadero'),
+ 'Combustion systems for waste oil and methane gas': ('废油及甲烷气燃烧系统', 'Sistemas de combustión para aceite usado y gas metano'),
+ 'Power plant construction and engineering': ('电厂建设与工程', 'Construcción e ingeniería de centrales eléctricas'),
+ 'PHG (pyrolysis hydrogen gasification) power plant system development': ('PHG（热解制氢气化）发电系统研发', 'Desarrollo de sistemas de generación eléctrica PHG (gasificación de hidrógeno por pirólisis)'),
+ 'Burner makers we have handled': ('曾合作的燃烧器制造商', 'Fabricantes de quemadores con los que hemos trabajado'),
+})
+KEEP.add('North American · Maxon · NFK · Volcano · Todd · Saacke · Pillard · Oertli')

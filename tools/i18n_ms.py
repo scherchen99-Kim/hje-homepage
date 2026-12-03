@@ -55,18 +55,22 @@ MS = {
    'Lawatan ke Langkawi',
  'Pause':
    'Jeda',
- 'Message':
-   'Perutusan',
+ 'CEO message':
+   'Perutusan Ketua Pegawai Eksekutif',
  "“We put the customer's need for a clean environment first, and we keep improving our technology to meet it. Our goal is to be a company that partners around the world can trust.”":
    '“Kami mengutamakan keperluan pelanggan terhadap alam sekitar yang bersih dan terus menambah baik teknologi kami untuk memenuhinya. Matlamat kami adalah untuk menjadi syarikat yang dipercayai oleh rakan kongsi di seluruh dunia.”',
- 'Top Engineer':
-   'Ketua Jurutera',
+ 'CEO':
+   'Ketua Pegawai Eksekutif',
+ 'MSW–PHG (pyrolysis hydrogen gasification)': 'MSW–PHG (penggasan hidrogen melalui pirolisis)',
+ 'Fully automated, AI-based PHG system developed': 'Sistem PHG automatik sepenuhnya berasaskan AI berjaya dibangunkan',
+ 'Higher operating efficiency, lower operating costs and clean, pollution-free MSW treatment': 'Kecekapan operasi lebih tinggi, kos operasi lebih rendah dan rawatan MSW yang bersih tanpa pencemaran',
+ 'Generates 17 MW to a maximum of 24 MW, depending on the calorific value of the waste': 'Menjana 17 MW hingga maksimum 24 MW, bergantung pada nilai kalori sisa',
  'Not an incinerator that ends with smoke. A power plant that starts with waste.':
    'Bukan insinerator yang berakhir dengan asap, tetapi loji janakuasa yang bermula daripada sisa.',
- 'HJE factory building in Korea':
-   'Bangunan kilang HJE di Korea',
- 'HJE factory · Republic of Korea':
-   'Kilang HJE · Republik Korea',
+ 'HJE building in Korea':
+   'Bangunan HJE di Korea',
+ 'HJE · Republic of Korea':
+   'HJE · Republik Korea',
  'HJE Engineering has worked only in environmental engineering for more than 45 years. We burn waste completely, keep the flue gas clean, and send the heat to generate electricity for the communities and industries around the plant.':
    'HJE Engineering telah menumpukan sepenuhnya kepada kejuruteraan alam sekitar selama lebih 45 tahun. Kami membakar sisa sepenuhnya, memastikan gas serombong kekal bersih, dan menggunakan habanya untuk menjana elektrik bagi komuniti serta industri di sekitar loji.',
  'Our plants run in Korea and Malaysia, and governments in the Philippines, Indonesia, Vietnam, Cambodia and Costa Rica have asked us for proposals.':
@@ -313,8 +317,8 @@ MS = {
    'Ibu pejabat',
  '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, Republic of Korea':
    '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, Republik Korea',
- '1st office':
-   'Pejabat pertama',
+ '1st factory':
+   'Kilang pertama',
  '1178-3 Jisa-dong, Gangseo-gu, Busan Metropolitan City, Republic of Korea':
    '1178-3 Jisa-dong, Gangseo-gu, Bandar Raya Metropolitan Busan, Republik Korea',
  'HJE-AFRICA, Tunis, Tunisia':
@@ -343,3 +347,26 @@ MS = {
 
 # Sustainability: how we keep it clean (proposal pp.29–32)
 MS.update({'How we keep it clean': 'Cara kami memastikan pembakaran bersih', 'Clean at the source, not cleaned up afterwards': 'Mencegah pencemaran dari puncanya, bukan sekadar merawatnya kemudian', 'Most incinerators burn first and then scrub the smoke with large amounts of chemicals. HJE plants are built so that less pollution forms in the first place, and what remains is measured continuously at the stack.': 'Kebanyakan insinerator membakar sisa terlebih dahulu, kemudian merawat gas serombong menggunakan bahan kimia dalam kuantiti yang banyak. Loji HJE direka untuk mengurangkan pembentukan bahan pencemar sejak peringkat awal, manakala pelepasan melalui cerobong dipantau secara berterusan.', 'Black smoke from another incinerator stack': 'Asap hitam yang keluar dari cerobong insinerator lain', 'Other incinerators': 'Insinerator lain', 'HJE incinerator stack in operation': 'Cerobong insinerator HJE semasa beroperasi', 'HJE incinerator in operation': 'Insinerator HJE semasa beroperasi', 'Three-stage low-NOx combustion': 'Pembakaran NOx rendah tiga peringkat', 'Our patented burner re-burns the gas in three stages. By controlling fuel/air mixing, oxygen and flame temperature, it reduces the formation of nitrogen oxides (NOx).': 'Penunu berpaten kami menggunakan proses pembakaran semula tiga peringkat. Dengan mengawal nisbah campuran bahan api dan udara, kepekatan oksigen serta suhu nyalaan, sistem ini mengurangkan pembentukan nitrogen oksida (NOx).', 'Less than 1/30 of the chemicals': 'Penggunaan bahan kimia kurang daripada 1/30', 'Because the gas leaving the furnace is already clean, flue gas treatment needs under 1/30 of the chemicals other plants use, and its running cost becomes negligible.': 'Oleh sebab gas yang keluar dari relau sudah bersih, rawatan gas serombong memerlukan kurang daripada 1/30 bahan kimia yang digunakan oleh loji lain, dan kos operasinya menjadi sangat kecil.', 'Odor turned into a cleaning agent': 'Daripada punca bau kepada agen pengurangan bahan pencemar', 'Ammonia-laden air from the waste pit and dryer is fed in as combustion air, and the odor compounds are broken down above 250 °C. The ammonia also helps reduce NOx, on the same principle as urea in diesel exhaust treatment.': 'Udara yang mengandungi ammonia daripada ruang penyimpanan sisa dan pengering disalurkan ke dalam relau sebagai udara pembakaran, dan sebatian penyebab bau diuraikan pada suhu melebihi 250 °C. Ammonia ini juga membantu mengurangkan nitrogen oksida (NOx), berdasarkan prinsip yang sama seperti larutan urea dalam rawatan ekzos enjin diesel.', 'About 1/30 of the wastewater, measured': 'Penghasilan air sisa kira-kira 1/30 berbanding insinerator lain', 'Cleaner combustion leaves about 1/30 of the wastewater of other incinerators. Stack emissions are recorded continuously by a CEMS (called TMS in Korea), the monitoring standard used worldwide.': 'Pembakaran yang lebih bersih menghasilkan air sisa pada kadar kira-kira 1/30 berbanding insinerator lain. Pelepasan melalui cerobong direkodkan secara berterusan menggunakan Sistem Pemantauan Pelepasan Berterusan (CEMS), yang dikenali sebagai TMS di Korea.'})
+
+# ---- what we do ----
+MS.update({
+ 'What we do': 'Bidang perniagaan',
+ 'Total plant and recycling engineering': 'Kejuruteraan menyeluruh bagi loji dan kitar semula',
+ 'HJE Engineering was established in 1978 and specializes in environmental business with advanced eco-technology. We are a pioneer in Korea in building plants that turn biomass (palm), municipal, industrial and hospital waste into energy.': 'HJE Engineering ditubuhkan pada tahun 1978 dan mengkhusus dalam bidang alam sekitar dengan teknologi hijau termaju. Kami ialah perintis di Korea dalam pembinaan loji yang menukar biojisim (sawit) serta sisa perbandaran, perindustrian dan hospital kepada tenaga.',
+ 'Established as the Korea agent of Lamborghini and Thermomec, Italy': 'Ditubuhkan sebagai ejen Korea bagi Lamborghini dan Thermomec, Itali',
+ 'Developed a gun-type heavy oil burner, the first in the Korean market': 'Membangunkan penunu minyak bahan api berat jenis gun-type, yang pertama di pasaran Korea',
+ 'Worked with Samsung Engineering, LG Machine and Hyundai Heavy Industries on incinerators optimized for Korea': 'Bekerjasama dengan Samsung Engineering, LG Machine dan Hyundai Heavy Industries bagi insinerator yang dioptimumkan untuk Korea',
+ 'Appointed consulting company for biomass gas burners': 'Dilantik sebagai syarikat perunding bagi penunu gas biojisim',
+ 'Incinerator patent for food waste treatment technology and zeolite. PHG system developed': 'Paten insinerator bagi teknologi rawatan sisa makanan dan zeolit. Sistem PHG dibangunkan',
+ 'Langkawi incinerator plant, Malaysia: built and managed with our technology for domestic and landfill waste': 'Loji insinerator Langkawi, Malaysia: dibina dan dikendalikan menggunakan teknologi kami untuk merawat sisa domestik dan sisa dari tapak pelupusan',
+ 'Main technologies': 'Teknologi utama',
+ 'Incinerators and furnaces for municipal and industrial waste': 'Insinerator dan relau untuk sisa perbandaran dan perindustrian',
+ 'Wastewater treatment for food waste and sewage': 'Rawatan air sisa daripada sisa makanan dan kumbahan',
+ 'Sewage sludge treatment': 'Rawatan enap cemar kumbahan',
+ 'White smoke removal': 'Sistem penghapusan kepulan wap putih',
+ 'Drying of sludge from steelmaking (carbon), paper, sewage and livestock manure': 'Pengeringan enap cemar daripada industri keluli (karbon), industri kertas dan rawatan kumbahan, serta najis ternakan',
+ 'Combustion systems for waste oil and methane gas': 'Sistem pembakaran minyak terpakai dan gas metana',
+ 'Power plant construction and engineering': 'Pembinaan dan kejuruteraan loji janakuasa',
+ 'PHG (pyrolysis hydrogen gasification) power plant system development': 'Pembangunan sistem penjanaan kuasa PHG (penggasan hidrogen melalui pirolisis)',
+ 'Burner makers we have handled': 'Pengeluar penunu yang pernah bekerjasama dengan kami',
+})
