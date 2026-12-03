@@ -331,3 +331,15 @@ const hdr = document.querySelector('.hdr');
 const onScrollHdr = () => hdr.classList.toggle('scrolled', scrollY > 8);
 addEventListener('scroll', onScrollHdr, { passive: true }); onScrollHdr();
 // hdr.scrolled
+
+/* ---------- TOP button: follows the page at the bottom right, shown once the first screen is scrolled away ---------- */
+(() => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'totop';
+  b.setAttribute('aria-label', { ko: '맨 위로', zh: '返回顶部', es: 'Volver arriba', ms: 'Kembali ke atas' }[document.documentElement.lang.slice(0, 2)] || 'Back to top');
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg><span aria-hidden="true">TOP</span>';
+  document.body.append(b);
+  b.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }));
+  const hero = document.querySelector('.hero');
+  new IntersectionObserver(es => b.classList.toggle('show', !es[0].isIntersecting), { rootMargin: '-45% 0px 0px 0px' }).observe(hero);
+})();
