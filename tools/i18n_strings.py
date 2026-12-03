@@ -200,8 +200,9 @@ T = {
  'Talk to our engineering team.': ('欢迎联系我们的工程团队。', 'Hable con nuestro equipo de ingeniería.'),
  'Head office': ('总部', 'Oficina central'),
  '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, Republic of Korea': ('韩国京畿道抱川市苏屹邑古毛里534', '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, República de Corea'),
- '2nd factory': ('第二工厂', 'Segunda planta'),
- '35, Noksan Saneop Jung-ro, Gangseo-gu, Busan, Republic of Korea': ('韩国釜山广域市江西区绿山产业中路35', '35, Noksan Saneop Jung-ro, Gangseo-gu, Busan, República de Corea'),
+ '1st office': ('第一办公室', 'Primera oficina'),
+ '1178-3 Jisa-dong, Gangseo-gu, Busan Metropolitan City, Republic of Korea': ('韩国釜山广域市江西区智士洞1178-3', '1178-3 Jisa-dong, Gangseo-gu, Ciudad Metropolitana de Busan, República de Corea'),
+ 'HJE-AFRICA, Tunis, Tunisia': ('HJE-AFRICA，突尼斯共和国突尼斯市', 'HJE-AFRICA, Túnez (Túnez)'),
  'Branch': ('分公司', 'Sucursal'),
  'REBIO ALAM SEKITAR SDN. BHD., Kuala Lumpur, Malaysia': ('REBIO ALAM SEKITAR SDN. BHD.，马来西亚吉隆坡', 'REBIO ALAM SEKITAR SDN. BHD., Kuala Lumpur, Malasia'),
  # ---- footer ----
@@ -210,7 +211,7 @@ T = {
  'Certification &amp; patents': ('认证与专利', 'Certificaciones y patentes'),
  'Patents &amp; certification': ('专利与认证', 'Patentes y certificaciones'),
  'Contact': ('联系方式', 'Contacto'),
- 'Busan factory': ('釜山工厂', 'Planta de Busan'),
+ 'Tunis branch': ('突尼斯分公司', 'Sucursal de Túnez'),
  'Kuala Lumpur branch': ('吉隆坡分公司', 'Sucursal de Kuala Lumpur'),
  '© HJE Engineering. All rights reserved.': ('© HJE Engineering 版权所有。', '© HJE Engineering. Todos los derechos reservados.'),
 }

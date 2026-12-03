@@ -709,3 +709,4 @@ img{image-rendering:auto}
 .menu-open .totop{opacity:0;visibility:hidden}
 @media (max-width:760px){ .totop{width:48px;height:48px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom))} }
 @media (max-width:1400px){ .ftr__bottom p{padding-right:64px} }   /* keep the copyright line clear of the TOP button */
+.addr dd+dd{margin-top:6px}

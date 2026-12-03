@@ -313,10 +313,12 @@ MS = {
    'Ibu pejabat',
  '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, Republic of Korea':
    '534, Gomo-ri, Soheul-eup, Pocheon-si, Gyeonggi-do, Republik Korea',
- '2nd factory':
-   'Kilang kedua',
- '35, Noksan Saneop Jung-ro, Gangseo-gu, Busan, Republic of Korea':
-   '35, Noksan Saneop Jung-ro, Gangseo-gu, Busan, Republik Korea',
+ '1st office':
+   'Pejabat pertama',
+ '1178-3 Jisa-dong, Gangseo-gu, Busan Metropolitan City, Republic of Korea':
+   '1178-3 Jisa-dong, Gangseo-gu, Bandar Raya Metropolitan Busan, Republik Korea',
+ 'HJE-AFRICA, Tunis, Tunisia':
+   'HJE-AFRICA, Tunis, Tunisia',
  'Branch':
    'Cawangan',
  'REBIO ALAM SEKITAR SDN. BHD., Kuala Lumpur, Malaysia':
@@ -331,8 +333,8 @@ MS = {
    'Paten dan pensijilan',
  'Contact':
    'Hubungi kami',
- 'Busan factory':
-   'Kilang Busan',
+ 'Tunis branch':
+   'Cawangan Tunis',
  'Kuala Lumpur branch':
    'Cawangan Kuala Lumpur',
  '© HJE Engineering. All rights reserved.':
